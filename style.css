@@ -1,0 +1,111 @@
+/* CSS VARIABLES */
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #17a2b8;
+
+  --font-family: 'Helvetica Neue', Arial, sans-serif;
+  --heading-font-family: 'Georgia', serif;
+
+  --spacing-unit: 1rem;
+}
+
+/* BASE STYLES */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+p {
+  margin-bottom: var(--spacing-unit);
+}
+
+span {
+  display: inline-block;
+  margin-bottom: var(--spacing-unit);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font-family);
+  margin-bottom: var(--spacing-unit);
+  line-height: 1.2;
+}
+
+/* PAGES STYLES */
+/* HOME */
+
+/* ABOUT */
+
+/* PROJECTs */
+
+/* CONTACT */
+
+/* SERVICES */
+
+
+/* CSS ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+/* MEDIA QUERIES */
+/* TABLES */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    body {
+        font-size: 12px;
+    }
+}
