@@ -507,6 +507,32 @@ h3 {
   padding-block: 4.5rem;
 }
 
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.about-hero-image {
+  width: 100%;
+  max-height: 440px;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.about-hero-copy .eyebrow {
+  margin-bottom: 1.25rem;
+}
+
+.about-hero-copy > p:last-child {
+  max-width: 38rem;
+  margin-top: 1.25rem;
+  color: #59665f;
+  font-size: 1.15rem;
+}
+
 .page-hero h1 {
   max-width: 14ch;
   font-size: clamp(3rem, 8vw, 6rem);
@@ -665,6 +691,15 @@ h3 {
   .header-inner,
   .footer-inner {
     width: min(calc(100% - 2rem), var(--container));
+  }
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .about-hero-image {
+    max-height: 320px;
   }
 
   .header-inner {
