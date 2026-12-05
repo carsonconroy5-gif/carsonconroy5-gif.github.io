@@ -509,12 +509,19 @@ h3 {
 
 .about-hero {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: clamp(2rem, 6vw, 5rem);
 }
 
+.about-hero-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
 .about-hero-image {
+  grid-column: 2;
+  grid-row: 1;
   width: 100%;
   max-height: 440px;
   aspect-ratio: 4 / 3;
@@ -630,6 +637,28 @@ h3 {
   resize: vertical;
 }
 
+.services-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.services-hero-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.services-hero-image {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  max-height: 440px;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -699,7 +728,14 @@ h3 {
   }
 
   .about-hero-image {
+    grid-column: 1;
+    grid-row: 2;
     max-height: 320px;
+  }
+
+  .about-hero-copy {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   .header-inner {
