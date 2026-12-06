@@ -89,7 +89,7 @@ h3 {
 }
 
 :focus-visible {
-  outline: 3px solid #d69b45;
+  outline: 3px solid #8a5a16;
   outline-offset: 4px;
 }
 
@@ -177,7 +177,7 @@ h3 {
 .hero-intro {
   max-width: 36rem;
   margin-top: 1.75rem;
-  color: #526058;
+  color: #4f5d55;
   font-size: clamp(1.05rem, 2vw, 1.28rem);
 }
 
@@ -283,7 +283,7 @@ h3 {
 .about-copy > p:not(.lead) {
   max-width: 34rem;
   margin-top: 1.25rem;
-  color: #59665f;
+  color: #4f5d55;
 }
 
 .about-stats {
@@ -306,7 +306,7 @@ h3 {
 }
 
 .about-stats span {
-  color: #69756f;
+  color: #59665f;
   font-size: 0.78rem;
 }
 
@@ -324,7 +324,7 @@ h3 {
 
 .split-heading > p {
   max-width: 25rem;
-  color: #69756f;
+  color: #59665f;
 }
 
 .project-grid {
@@ -388,7 +388,7 @@ h3 {
 
 .project-type {
   margin-bottom: 0.35rem;
-  color: #6b766f;
+  color: #59665f;
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -431,14 +431,14 @@ h3 {
 .skill-number {
   display: block;
   margin-bottom: 4.5rem;
-  color: #7c877f;
+  color: #59665f;
   font-size: 0.78rem;
 }
 
 .skill-card p {
   max-width: 19rem;
   margin-top: 0.9rem;
-  color: #657069;
+  color: #59665f;
 }
 
 .contact {
@@ -488,7 +488,7 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: #667169;
+  color: #59665f;
   font-size: 0.88rem;
 }
 
@@ -553,7 +553,7 @@ h3 {
 .about-hero-copy > p:last-child {
   max-width: 38rem;
   margin-top: 1.25rem;
-  color: #59665f;
+  color: #4f5d55;
   font-size: 1.15rem;
 }
 
@@ -565,7 +565,7 @@ h3 {
 .page-hero p:last-child {
   max-width: 38rem;
   margin-top: 1.25rem;
-  color: #59665f;
+  color: #4f5d55;
   font-size: 1.15rem;
 }
 
@@ -653,6 +653,7 @@ h3 {
   display: grid;
   gap: 0.4rem;
   font-weight: 700;
+  color: var(--ink);
 }
 
 .contact-form input,
